@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo Bendungan Kateng">
+  <defs>
+    <clipPath id="emblem-clip">
+      <circle cx="100" cy="100" r="82" />
+    </clipPath>
+    <linearGradient id="emerald-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#186B52" />
+      <stop offset="100%" stop-color="#0F4C3A" />
+    </linearGradient>
+    <linearGradient id="terracotta-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E69B70" />
+      <stop offset="100%" stop-color="#C86D3B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Crisp Ring (works on both light and dark backgrounds, transparent outside) -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.9" />
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#0F4C3A" stroke-width="4" />
+  <circle cx="100" cy="100" r="82" fill="#F7F5F0" />
+
+  <!-- Clipped Emblem Scene -->
+  <g clip-path="url(#emblem-clip)">
+    <!-- Terracotta Sun -->
+    <circle cx="132" cy="64" r="20" fill="url(#terracotta-grad)" />
+
+    <!-- Back & Front Hills (Desa Kateng) -->
+    <path d="M12 108 Q52 58 96 92 T188 86 L188 130 L12 130 Z" fill="#A8D5C2" />
+    <path d="M12 114 Q64 72 114 102 T188 96 L188 134 L12 134 Z" fill="#186B52" />
+
+    <!-- Dam Wall & Spillway Structure -->
+    <path d="M22 106 L178 106 L168 132 L32 132 Z" fill="#0F4C3A" />
+    <rect x="20" y="102" width="160" height="7" rx="3.5" fill="#C86D3B" />
+
+    <!-- Spillway Arches -->
+    <path d="M56 132 L56 116 A10 10 0 0 1 76 116 L76 132 Z" fill="#F7F5F0" />
+    <path d="M90 132 L90 115 A10 10 0 0 1 110 115 L110 132 Z" fill="#F7F5F0" />
+    <path d="M124 132 L124 116 A10 10 0 0 1 144 116 L144 132 Z" fill="#F7F5F0" />
+
+    <!-- Reservoir Water & Waves -->
+    <path d="M12 130 Q38 124 64 130 T116 130 T168 130 L188 130 L188 188 L12 188 Z" fill="url(#emerald-grad)" />
+    <path d="M24 146 Q52 139 80 146 T136 146 T184 146" fill="none" stroke="#A8D5C2" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M34 162 Q62 155 90 162 T146 162 T176 162" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85" />
+    <path d="M54 176 Q82 171 108 176 T152 176" fill="none" stroke="#E69B70" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+  </g>
+
+  <!-- Inner Framing Ring -->
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#0F4C3A" stroke-width="2.5" />
+</svg>
