@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-teal: #0F4C3A;
+  --color-forest-green: #0B3B2D;
+  --color-sage-green: #A8D5C2;
+  --color-sage-tint: #E6EFEA;
+  --color-warm-ivory: #F7F5F0;
+  --color-soft-white: #FFFFFF;
+  --color-champagne-gold: #C86D3B;
+  --color-charcoal: #182420;
+  --color-muted-slate: #4A5D55;
+  --color-outline-subtle: #D4DFD8;
+  --color-outline: #B4C7BC;
+  --color-error: #BA1A1A;
+}
+
+@layer base {
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    background-color: #F7F5F0;
+    color: #182420;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0F4C3A;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-serenity {
+  box-shadow: 0 8px 24px -4px rgba(15, 76, 58, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .print-card {
+    border: 1px solid #B4C7BC !important;
+    box-shadow: none !important;
+  }
+}
